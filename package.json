@@ -1,0 +1,24 @@
+{
+  "name": "facebook-album-exporter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benrobson/facebook-album-exporter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/benrobson/facebook-album-exporter/issues"
+  },
+  "homepage": "https://github.com/benrobson/facebook-album-exporter#readme",
+  "dependencies": {
+    "playwright": "^1.61.1"
+  }
+}
